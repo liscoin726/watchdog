@@ -1,0 +1,9 @@
+{
+  "name": "watchdog",
+  "version": "1.0.0",
+  "description": "System and process monitoring with health checks and alerts",
+  "main": "src/index.js",
+  "keywords": ["monitoring", "health", "metrics", "alerts"],
+  "author": "liscoin726",
+  "license": "ISC"
+}
